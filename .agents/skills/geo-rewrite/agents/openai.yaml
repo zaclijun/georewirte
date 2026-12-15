@@ -1,0 +1,4 @@
+interface:
+  display_name: "NeoSeeAI GEO 写作与评估"
+  short_description: "从品牌知识库生成新文章、按证据优化旧稿，或独立完成六维 GEO 评分"
+  default_prompt: "使用 $geo-rewrite 根据指定的品牌资料和读者问题写一篇官网文章，附评分和依据。"
